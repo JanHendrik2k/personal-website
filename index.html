@@ -18,6 +18,10 @@
 			/* Edit this with your name or anything else */
 			content: 'Dahlhues';
 		}
+		#nycu-link {
+			display: inline-block;
+			font-weight: 700;
+		}
 	</style>
 </head>
 <body>
@@ -58,7 +62,7 @@
 					I enjoy developing innovative solutions that improve efficiency and scalability. Beyond technology, I’m particularly interested in management and entrepreneurship and am always looking for ways to improve teamwork, processes, and decision-making.
 					In my free time, I enjoy traveling, playing tennis, and learning about psychology and languages.
 					I actively live out of my comfort zone and tend to be idealistic and big-picture oriented.
-					<br><br>I'm currently located in Hsinchu, Taiwan.
+					<br><br>I'm currently located in Hsinchu, Taiwan. <a id="nycu-link" href="/nycu/">Explore the NYCU campus</a>
 				</p>
 			</div>
 		</div>
@@ -268,6 +272,7 @@
 
 		if (window.location.protocol === "file:") {
 			document.getElementById("pong-link").setAttribute("href", "pong/index.html");
+			document.getElementById("nycu-link").setAttribute("href", "nycu/index.html");
 		}
     </script>
 </body>
