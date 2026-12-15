@@ -1,279 +1,290 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Jan Hendrik Dahlhues CV</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jan Hendrik Dahlhues CV">
-    <meta name="author" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="css/kube.min.css" />
-    <link rel="stylesheet" href="css/font-awesome.min.css" />
-    <link rel="stylesheet" href="css/custom.min.css" />
-    <link rel="shortcut icon" href="img/favicon.png" />
-	<link href='https://fonts.googleapis.com/css?family=Playfair+Display+SC:700' rel='stylesheet' type='text/css'>
-	<link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
-	<style>
-		.intro h1:before {
-			/* Edit this with your name or anything else */
-			content: 'Dahlhues';
-		}
-		#nycu-link {
-			display: inline-block;
-			font-weight: 700;
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8efde">
+  <title>Jan Hendrik Dahlhues — AI Agents, Cloud Infrastructure &amp; Business</title>
+  <meta name="description" content="I’m Jan Hendrik Dahlhues. I work at the intersection of AI agents, cloud infrastructure and business. Explore my research, projects and Global MBA studies in Taiwan.">
+  <meta property="og:title" content="Jan Hendrik Dahlhues">
+  <meta property="og:description" content="At the intersection of AI agents, cloud infrastructure and business. Research, projects and my journey from Münster to Hsinchu.">
+  <meta property="og:image" content="https://dahlhues.com/assets/horizon.webp">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://dahlhues.com/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/type/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/horizon.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script defer src="js/portfolio.js"></script>
 </head>
 <body>
-	<!-- Navigation -->
-	<div class="main-nav">
-		<div class="container">
-			<header class="group top-nav">
-				<div class="navigation-toggle" data-tools="navigation-toggle" data-target="#navbar-1">
-				    <span class="logo">Jan Hendrik Dahlhues</span>
-				</div>
-			    <nav id="navbar-1" class="navbar item-nav">
-				    <ul>
-				        <li class="active"><a href="#about">About</a></li>
-				        <li><a href="#experiences">Experiences</a></li>
-				        <li><a href="#skills">Skills</a></li>
-						<li><a href="#others">Others</a></li>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+    <symbol id="bird" viewBox="0 0 40 20"><path d="M0 3Q13 3 20 13Q28 5 40 6Q29 8 20 18Q14 7 0 3Z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip introduction</a>
+  <header class="masthead">
+    <a class="wordmark" href="#home" aria-label="JHD. Jan Hendrik Dahlhues, home">JHD<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a class="contact-button" href="#contact">Get in touch <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="landscape" aria-hidden="true">
+        <img class="horizon" src="assets/horizon.webp" alt="" width="1344" height="756" fetchpriority="high">
+        <div class="flock">
+          <svg><use href="#bird"/></svg><svg><use href="#bird"/></svg>
+          <svg><use href="#bird"/></svg><svg><use href="#bird"/></svg><svg><use href="#bird"/></svg>
+        </div>
+        <img class="pines" src="assets/pines.webp"
+          srcset="assets/pines-sm.webp 560w, assets/pines.webp 1344w"
+          sizes="(max-width: 760px) 72vw, 47vw" alt="" width="1344" height="756">
+        <img class="ridge" src="assets/ridge.webp"
+          srcset="assets/ridge-sm.webp 848w, assets/ridge.webp 1344w"
+          sizes="(max-width: 760px) 107vw, (max-aspect-ratio: 6/5) 75vw, 57vw" alt="" width="1344" height="756" fetchpriority="high">
+      </div>
+      <div class="hero-intro">
+        <div class="location label"><i class="beacon"></i>Hsinchu, Taiwan<span aria-hidden="true"></span><time data-clock></time></div>
+        <h1><span>Jan Hendrik</span> <span>Dahlhues<span class="stop">.</span></span></h1>
+        <p>At the intersection of AI agents,<br>cloud infrastructure and business.<br>Currently pursuing a Global MBA at NYCU.</p>
+      </div>
+      <div class="hero-base">
+        <a class="explore label" href="#about"><span class="circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span>Scroll to explore</a>
+        <button class="sound label" type="button" aria-pressed="false" hidden>
+          <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sound-state">Sound off</span>
+        </button>
+      </div>
+    </section>
 
-					</ul>
-				</nav>
-			</header>
-		</div>
-	</div>
+    <section id="about" class="about chapter">
+      <svg class="contours" viewBox="0 0 700 700" aria-hidden="true"></svg>
+      <div class="wrap about-layout">
+        <figure class="portrait" data-reveal>
+          <img src="assets/newpic.webp" width="960" height="1440" alt="Jan Hendrik Dahlhues" loading="lazy">
+          <figcaption>Seeking discomfort.</figcaption>
+        </figure>
+        <div class="story" data-reveal>
+          <p class="label kicker">About me</p>
+          <h2>From Münster<br>to Hsinchu<span>.</span></h2>
+          <p>I’m Jan Hendrik. I started out as a network engineer in Germany. My master’s took me to Sweden and Finland, where I built an AI agent at Ericsson to help engineers find out why a build failed.</p>
+          <p>Now I’m pursuing a Master of Business Administration at National Yang Ming Chiao Tung University in Taiwan. I’m especially interested in entrepreneurship, strategy, management and finance.</p>
+          <p>Outside of work, I play tennis, travel, learn Mandarin, and test different AI approaches. I even turned my university campus into a game.</p>
+          <div class="actions">
+            <a class="text-link" href="https://github.com/JanHendrik2k">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+            <a class="text-link" href="https://www.linkedin.com/in/dahlhues/">LinkedIn <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-	<!-- Introduction -->
-	<div class="intro section" id="about">
-		<div class="container">
-			<p>Hello, I'm Jan Hendrik</p>
-			<div class="units-row units-split wrap">
-				<div class="unit-20">
-					<img src="img/ava2.jpg" alt="Avatar">
-				</div>
-				<div class="unit-80">
-					<h1>I am interested in<br><span id="typed"></span></h1>
-				</div>
-				<p>
-					I have a strong background in DevOps, AIOps, and network engineering, with experience in automation, IPv6 deployment, and infrastructure management.
-					I’m currently pursuing an MBA to continue my international journey while combining my background in computer science with a stronger understanding of strategy, management, and finance.
-					I enjoy developing innovative solutions that improve efficiency and scalability. Beyond technology, I’m particularly interested in management and entrepreneurship and am always looking for ways to improve teamwork, processes, and decision-making.
-					In my free time, I enjoy traveling, playing tennis, and learning about psychology and languages.
-					I actively live out of my comfort zone and tend to be idealistic and big-picture oriented.
-					<br><br>I'm currently located in Hsinchu, Taiwan. <a id="nycu-link" href="/nycu/">Explore the NYCU campus</a>
-				</p>
-			</div>
-		</div>
-	</div>
-
-	<!-- Work Experience -->
-	<div class="work section second" id="experiences2">
-		<div class="container">
-			<h1>Work<br>Experiences</h1>
-			<ul class="work-list">
-				<li>November 2025 - June 2026</li>
-				<li><a href="https://www.ericsson.com">Ericsson - Finland</a></li>
-				<li>Software Developer Trainee - Cloud Container Distribution (CCD)</li>
-				<li>Tasks:
-					<br>Master's Thesis: Design and Implementation of an LLM-Based Agent for Active Root Cause Analysis in Cloud-Native CI/CD Pipelines
-					<br>- Built an LLM-based RCA agent for cloud-native CI/CD pipeline failures
-					<br>- Integration into Jenkins to inspect clusters and runtime infrastructure before environment cleanup
-					<br>- Achieved 80% correct RCA results, with all remaining cases partially correct
-					<br>- Reduced perceived diagnostic effort by 74.2%
-					<br>- Cut average analysis time from 14.9 min to 3.9 min</li>
-			</ul>
-			<ul class="work-list">
-				<li>August 2025 - October 2025</li>
-				<li><a href="https://www.ericsson.com">Ericsson - Sweden</a></li>
-				<li>Student Worker - Software Defined Infrastructures (SDI)</li>
-			</ul>
-			<ul class="work-list">
-				<li>June 2025 - August 2025</li>
-				<li><a href="https://www.ericsson.com">Ericsson - Sweden</a></li>
-				<li>R&D Intern - Software Defined Infrastructures (SDI)</li>
-				<li>Tasks:
-					<br> - Developed a NETCONF load generator to simulate traffic and test system performance.
-					<br> - Analyzed process dependencies in a large-scale system using statistical methods.
-					<br> - Applied techniques such as Granger causality tests, VAR models, and L1/L2 regularized regression for dependency analysis.</li>
-			</ul>
-			<ul class="work-list">
-				<li>September 2023 - July 2024</li>
-				<li><a href="https://www.lvm.de">LVM Landwirtschaftlicher Versicherungsverein Münster a.G.</a></li>
-				<li>Specialist System Development / Network Engineer</li>
-				<li>Tasks:
-					<br> - DNS-System configurations
-					<br> - Automation of network tasks using Ansible / Python
-					<br> - Implementation of IPv6
-					<br> - Training of new employees</li>
-
-			</ul>
-			<ul class="work-list">
-				<li>August 2019 - September 2023</li>
-				<li><a href="https://www.lvm.de">LVM Landwirtschaftlicher Versicherungsverein Münster a.G.</a></li>
-				<li>Dual Study / Network Engineer</li>
-				<li>Tasks:
-					<br> - Work, study and training in the field of IT
-					<br> - Specialization on the field of network engineering</li>
-			</ul>
-		</div>
-	</div>
-
-	<!-- Education -->
-	<div class="work section second" id="experiences">
-		<div class="container">
-			<h1>Education</h1>
-			<ul class="work-list">
-				<li>September 2026 - present</li>
-				<li><a href="https://www.nycu.edu.tw/nycu/ch/index">National Yang Ming Chiao Tung University</a></li>
-				<li>Studies: Global MBA (GMBA)</li>
-			</ul>
-			<ul class="work-list">
-				<li>September 2025 - May 2026</li>
-				<li><a href="https://www.aalto.fi/">Aalto University</a></li>
-				<li>Studies: ICT Innovation M.Sc</li>
-				<li>Graduated with honours
-					<br><br>EIT Digital Master’s Programme (Double Degree) in ICT Innovation, exit University
-					<br>Major: Cloud and Network Infrastructure
-					<br>Minor: Innovation and Entrepreneurship
-					<br><br>Courses taken:
-					<br>Network Security
-					<br>Internet Traffic Measurements and Analysis
-					<br>Laboratory Course in Networking and Cloud Technologies
-					<br>Telecom Forum
-					<br>I&E Study Project
-					<br>Chinese 3
-					<br>Introduction Course for Master's students: Career and Working Life Skills
-					<br>Master's Thesis
-				</li>
-			</ul>
-			<ul class="work-list">
-				<li>August 2024 - August 2025</li>
-				<li><a href="https://www.kth.se">KTH Royal Institute of Technology</a></li>
-				<li>Studies: ICT Innovation M.Sc</li>
-				<li>Graduated with honours
-					<br><br>EIT Digital Master’s Programme (Double Degree) in ICT Innovation, entry University
-					<br>Major: Cloud and Network Infrastructure
-					<br>Minor: Innovation and Entrepreneurship
-					<br><br>Courses taken:
-					<br>Advanced Internetworking
-					<br>Research Methodology and Scientific Writing
-					<br>Data-Intensive Computing
-					<br>Entrepreneurship for Engineers
-					<br>Queuing Theory and Teletraffic Systems
-					<br>Business Development Lab of Entrepreneurship Engineers
-					<br>Technology-based Entrepreneurship
-					<br>Wireless Networks
-				</li>
-			</ul>
-			<ul class="work-list">
-				<li>October 2020 - September 2023</li>
-				<li><a href="https://www.fh-muenster.de/de/">FH Münster University of Applied Sciences</a></li>
-				<li>Studies: Computer Science B.Sc</li>
-				<li>Topic of the bachelor's thesis: "IPv6@LVM: Evaluation of the
-					use of IPv6 in a dual-stack implementation and proof of concept
-					of an HTTP proxy server as a transition mechanism”</li>
-			</ul>
-			<ul class="work-list">
-				<li>August 2019 - January 2022</li>
-				<li><a href="https://www.lvm.de">LVM Landwirtschaftlicher Versicherungsverein Münster a.G.</a></li>
-				<li>Training: state-certified IT specialist for system integration</li>
-				<li>Topic of the thesis: “Installed and configured new data center switches and automated network tests using Ansible”</li>
-			</ul>
-		</div>
-	</div>
-
-	<!-- Technical Skills -->
-	<div class="skills section second" id="skills">
-		<div class="container">
-			<h1>Skills</h1>
-			<ul class="skill-list list-flat">
-				<li>Cloud and DevOps</li>
-				<li>Ansible / DevOps and AIOps / AI Agent System Design / CI/CD Pipelines (Jenkins, Gitlab) / OpenStack / Kubernetes</li>
-			</ul>
-			<ul class="skill-list list-flat">
-				<li>Network communication</li>
-				<li>Routing & Switching / BGP / UDP & TCP / IPv4 & IPv6 / EVPN-VXLAN / NETCONF</li>
-			</ul>
-			<ul class="skill-list list-flat">
-				<li>Systems</li>
-				<li>DNS / DHCP / Linux</li>
-			</ul>
-			<ul class="skill-list list-flat">
-				<li>Programming languages</li>
-				<li>Java / C / Python / "Matlab"</li>
-			</ul>
-			<ul class="skill-list list-flat">
-				<li>Natural languages</li>
-				<li>German / English / Swedish (basics) / Mandarin (basics)</li>
-			</ul>
-		</div>
-	</div>
-
-	<!-- Award & Achievements -->
-	<div class="award section second" id="others">
-		<div class="container">
-			<h1>Awards and Qualifications</h1>
-			<ul class="award-list list-flat">
-				<li>May 2026</li>
-				<li>Graduation with honours (Aalto University, M.Sc)</li>
-			</ul>
-			<ul class="award-list list-flat">
-				<li>February 2025 - present</li>
-				<li>Volunteer work: EIT student ambassador</li>
-			</ul>
-			<ul class="award-list list-flat">
-				<li>November 2023</li>
-				<li>Professional English (TOEFL iBT Score: 93)</li>
-			</ul>
-			<ul class="award-list list-flat">
-				<li>September 2023</li>
-				<li>Trainer certificate (IHK Nord Westfalen)</li>
-			</ul>
-		</div>
-	</div>
-
-
-	<!-- Quote -->
-	<div class="quote">
-		<div class="container text-centered">
-			<h1>Seeking discomfort.</h1>
-		</div>
-	</div>
-
-	<footer>
-		<div class="container">
-			<div class="units-row">
-			    <div class="unit-50">
-			    </div>
-				<div class="unit-50">
-					<ul class="social list-flat right">
-						<li><a href="mailto:janhendrik_d@gmx.de" aria-label="Email" title="Email"><i class="fa fa-send"></i></a></li>
-						<li><a href="https://linkedin.com/in/dahlhues" aria-label="LinkedIn" title="LinkedIn"><i class="fa fa-linkedin-square"></i></a></li>
-						<li><a id="pong-link" href="/pong/" aria-label="Play Pong" title="Play Pong"><i class="fa fa-gamepad"></i></a></li>
-					</ul>
-			    </div>
-			</div>
-		</div>
-	</footer>
-
-	<!-- Javascript -->
-	<script src="js/jquery.min.js"></script>
-	<script src="js/typed.min.js"></script>
-    <script src="js/kube.min.js"></script>
-    <script src="js/site.js"></script>
-    <script>
-		function newTyped(){}$(function(){$("#typed").typed({
-		// Change to edit type effect
-		strings: ["Innovation", "IT / CS", "Management", "Psychology"],
-
-		typeSpeed:90,backDelay:700,contentType:"html",loop:!0,resetCallback:function(){newTyped()}}),$(".reset").click(function(){$("#typed").typed("reset")})});
-
-		if (window.location.protocol === "file:") {
-			document.getElementById("pong-link").setAttribute("href", "pong/index.html");
-			document.getElementById("nycu-link").setAttribute("href", "nycu/index.html");
-		}
-    </script>
+    <section class="work chapter" id="work">
+      <div class="wrap">
+        <div class="section-heading" data-reveal>
+          <h2>Selected work<span>.</span></h2>
+        </div>
+        <div class="portfolio">
+          <article class="project" id="agent">
+            <div class="art">
+              <img src="assets/diagnosis.webp"
+                srcset="assets/diagnosis-sm.webp 760w, assets/diagnosis.webp 1152w"
+                sizes="auto, (max-width: 760px) 87vw, 42vw" width="1152" height="864" alt="Watercolor of an engineer at a console surrounded by server racks high in the mountains" loading="lazy">
+            </div>
+            <div class="description">
+              <p class="label"><b>01</b> Master’s thesis &nbsp; / &nbsp; 2026</p>
+              <h3>Active root cause analysis</h3>
+              <p>At Ericsson, I designed and implemented an LLM-based agent to diagnose failures in cloud-native CI/CD pipelines. I integrated it into Jenkins to inspect live Kubernetes clusters before cleanup and correlate runtime evidence with logs and test results.</p>
+              <p>Engineers rated 80% of the diagnoses as correct and the rest as partially correct. Average analysis time fell from an estimated 14.9 minutes by hand to 3.9 minutes with the agent. Engineers reported a 74.2% reduction in perceived diagnostic effort.</p>
+            </div>
+          </article>
+          <article class="project" id="guangfu">
+            <div class="art">
+              <img src="assets/guangfu.webp"
+                srcset="assets/guangfu-sm.webp 760w, assets/guangfu.webp 1152w"
+                sizes="auto, (max-width: 760px) 87vw, 42vw" width="1152" height="864" alt="A watercolor of a red scooter approaching the entrance to NYCU’s Guangfu campus" loading="lazy">
+            </div>
+            <div class="description">
+              <p class="label"><b>02</b> Browser game &nbsp; / &nbsp; 2026</p>
+              <h3>Guangfu Ride</h3>
+              <p>You can explore my campus in Hsinchu from the back of a scooter, right in your browser.</p>
+              <p>I used street maps, Taiwanese terrain data and Three.js to recreate the campus in 3D. Walk around, take a ride or bring up to three friends.</p>
+              <div class="actions">
+                <a class="text-link" href="nycu/">Explore campus <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="text-link" href="https://github.com/JanHendrik2k/GuangfuModel">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="janchinese">
+            <div class="art">
+              <img src="assets/mandarin.webp"
+                srcset="assets/mandarin-sm.webp 760w, assets/mandarin.webp 1152w"
+                sizes="auto, (max-width: 760px) 87vw, 42vw" width="1152" height="864" alt="Chinese handwriting practice sheets on a sunlit desk" loading="lazy">
+            </div>
+            <div class="description">
+              <p class="label"><b>03</b> Language learning &nbsp; / &nbsp; 2026</p>
+              <h3>JanChinese</h3>
+              <p>I built JanChinese to practise Mandarin with the words I’m actually learning. My classmates and friends use it too, and their feedback has been very positive.</p>
+              <p>One vocabulary list from Pleco becomes handwriting worksheets, Anki flashcards with audio and short reading exercises. Cloudflare Workers AI writes stories using the selected words. The app checks which words appear and adds pinyin and a glossary.</p>
+              <div class="actions">
+                <a class="text-link" href="https://janchinese.com/">Try JanChinese <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="text-link" href="https://github.com/JanHendrik2k/janchinese">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="produceio">
+            <div class="art">
+              <div class="lesson-frames">
+                <img src="assets/produceio/rope-around-earth.png" width="432" height="768" alt="A rope around the Earth" loading="lazy">
+                <img src="assets/produceio/pythagorean-theorem.png" width="432" height="768" alt="A visual proof of the Pythagorean theorem" loading="lazy">
+                <img src="assets/produceio/birthday-paradox.png" width="432" height="768" alt="Counting pairs in the birthday paradox" loading="lazy">
+              </div>
+            </div>
+            <div class="description">
+              <p class="label"><b>04</b> Video production &nbsp; / &nbsp; 2026</p>
+              <h3>ProduceIO</h3>
+              <p>I built a Python pipeline that turns scripted math lessons into short videos. ElevenLabs provides narration and speech timings. Manim animates the proof, and Remotion synchronizes the diagrams, presenter and captions with the spoken explanation.</p>
+              <p>After automated checks, Buffer schedules distribution to Instagram, TikTok and YouTube. Each lesson defines its own script and visuals, so the same workflow can produce explainers for other subjects.</p>
+              <div class="actions">
+                <button class="text-link watch" type="button" aria-haspopup="dialog" aria-controls="lesson">
+                  Watch example <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 4 13 8-13 8Z"/></svg>
+                </button>
+                <a class="text-link" href="https://github.com/JanHendrik2k/ProduceIO">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="project" id="cloud">
+            <div class="art">
+              <img src="assets/offload.webp"
+                srcset="assets/offload-sm.webp 760w, assets/offload.webp 1152w"
+                sizes="auto, (max-width: 760px) 87vw, 42vw" width="1152" height="864" alt="Signals crossing a mountain valley from a mobile tower to a data center" loading="lazy">
+            </div>
+            <div class="description">
+              <p class="label"><b>05</b> Network modelling &nbsp; / &nbsp; 2025</p>
+              <h3>Mobile cloud offloading</h3>
+              <p>When is it faster for a phone to process a task itself, and when should it send the work to the cloud?</p>
+              <p>I studied two queueing models and used MATLAB to compare how the split between local and remote processing affects delay and system stability.</p>
+              <div class="actions">
+                <a class="text-link" href="https://github.com/JanHendrik2k/EP2200_Project">View on GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <a class="text-link repositories" href="https://github.com/JanHendrik2k?tab=repositories">All repositories <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+    </section>
+    <div class="background">
+      <div class="wrap">
+        <section id="experience" class="chapter history">
+          <h2 data-reveal>Experience<span>.</span></h2>
+          <div class="records" data-reveal>
+            <details>
+              <summary>
+                <span class="label">Nov 2025 – Jun 2026</span>
+                <span><strong>Ericsson</strong>Software Developer Trainee · Finland</span>
+              </summary>
+              <div><p>For my master’s thesis on Ericsson’s Cloud Container Distribution team, I built an AI agent for root cause analysis in cloud-native CI/CD pipelines. It gathers evidence across Jenkins, test reports and live Kubernetes resources, then writes a structured diagnosis.</p></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Jun – Oct 2025</span>
+                <span><strong>Ericsson</strong>R&amp;D Intern &amp; Student Worker · Sweden</span>
+              </summary>
+              <div><p>I joined the Software Defined Infrastructures team as an R&amp;D intern and stayed on as a student worker. I built a NETCONF load generator and studied process dependencies using Granger causality tests, vector autoregression and regularized regression.</p></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Sep 2023 – Jul 2024</span>
+                <span><strong>LVM Versicherung</strong>Network Engineer · Germany</span>
+              </summary>
+              <div><p>In Münster, I worked on IPv6 deployment and DNS configuration, automated network tasks in Python and Ansible, and helped train new employees.</p></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Aug 2019 – Sep 2023</span>
+                <span><strong>LVM Versicherung</strong>Dual Student, Network Engineering · Germany</span>
+              </summary>
+              <div><p>I combined computer science studies with hands-on network engineering. For my vocational qualification in systems integration, I configured data center switches and automated network tests using Ansible.</p></div>
+            </details>
+          </div>
+        </section>
+        <section id="education" class="chapter history">
+          <h2 data-reveal>Education<span>.</span></h2>
+          <div class="records" data-reveal>
+            <details>
+              <summary>
+                <span class="label">Sep 2026 – Present</span>
+                <span><strong>National Yang Ming Chiao Tung University</strong>Global MBA · Taiwan</span>
+              </summary>
+              <div><p>At NYCU in Hsinchu, I’m building on my computer science background with studies in strategy, management and finance.</p>
+              <a class="text-link" href="nycu/">Ride around campus <svg aria-hidden="true"><use href="#diagonal"/></svg></a></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Sep 2025 – May 2026</span>
+                <span><strong>Aalto University</strong>MSc in ICT Innovation, with honours · Finland</span>
+              </summary>
+              <div><p>I finished my EIT Digital double degree at Aalto, majoring in Cloud and Network Infrastructure with a minor in Innovation and Entrepreneurship. My thesis at Ericsson focused on applying large language models to infrastructure failures.</p></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Aug 2024 – Aug 2025</span>
+                <span><strong>KTH Royal Institute of Technology</strong>MSc in ICT Innovation, with honours · Sweden</span>
+              </summary>
+              <div><p>I started the EIT Digital double degree in Stockholm, studying advanced networking, data-intensive computing, queueing theory and entrepreneurship. I’ve also volunteered as an EIT student ambassador since 2025.</p></div>
+            </details>
+            <details>
+              <summary>
+                <span class="label">Oct 2020 – Sep 2023</span>
+                <span><strong>FH Münster</strong>BSc in Computer Science · Germany</span>
+              </summary>
+              <div><p>My bachelor’s thesis evaluated dual-stack IPv6 deployment at LVM and included a proof of concept for using an HTTP proxy to bridge the transition.</p></div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="contact" class="contact chapter">
+    <img class="night" src="assets/night.webp" width="1344" height="756" alt="" loading="lazy">
+    <div class="wrap">
+      <div class="signoff" data-reveal>
+        <p class="label kicker">Contact</p>
+        <h2>Get in touch<span>.</span></h2>
+        <div class="email">
+          <a href="mailto:janhendrik_d@gmx.de">janhendrik_d@gmx.de <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <button class="circle copy" type="button" aria-label="Copy email address" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <span role="status" class="copy-status"></span>
+        </div>
+        <div class="actions">
+          <a class="text-link" href="https://github.com/JanHendrik2k">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="text-link" href="https://www.linkedin.com/in/dahlhues/">LinkedIn <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="text-link" href="pong/">Play Pong <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+      </div>
+      <div class="end">
+        <span>© <span id="year">2026</span> Jan Hendrik Dahlhues</span>
+        <a class="back label" href="#home">Back to top <span class="circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="lesson" aria-labelledby="lesson-title">
+    <div class="lesson-heading">
+      <h2 id="lesson-title">Can Two Slides Prove Pythagoras?</h2>
+      <form method="dialog">
+        <button class="circle" aria-label="Close video" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </form>
+    </div>
+    <video controls playsinline preload="none" width="1080" height="1920" aria-labelledby="lesson-title" src="assets/produceio/pythagorean-theorem.mp4">
+      <track kind="captions" src="assets/produceio/pythagorean-theorem.vtt" srclang="en" label="English">
+    </video>
+  </dialog>
 </body>
 </html>
