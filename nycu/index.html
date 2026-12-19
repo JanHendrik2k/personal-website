@@ -118,7 +118,7 @@ input[type=checkbox]{width:17px;height:17px;cursor:pointer}
 .progress{width:250px;height:3px;background:#ffffff1c;position:relative;overflow:hidden}
 .progress:before{content:"";position:absolute;inset:0 75% 0 0;background:#ff7139;animation:loading 1.5s ease-in-out infinite alternate}
 @keyframes loading{to{transform:translateX(300%)}}
-@media (max-width:1390px){#place{left:var(--edge);bottom:calc(var(--edge) + var(--mini) + 16px)}#area{font-size:18px}}
+@media (max-width:1520px){#place{left:var(--edge);bottom:calc(var(--edge) + var(--mini) + 16px)}#area{font-size:18px}}
 @media (max-width:900px),(max-height:600px){
  :root{--dial:132px;--mini:124px;--edge:15px}strong{font-size:21px}
  .wings{width:30px}.wordmark{gap:6px}.wordmark small{font-size:9px}
@@ -127,7 +127,7 @@ input[type=checkbox]{width:17px;height:17px;cursor:pointer}
  .mapbody{gap:16px}.dest{width:208px}.option{font-size:12px}
  #gear{left:13%}section{padding:18px}.columns{gap:18px}label,.controls p{font-size:12px}}
 @media(max-width:600px){
- .wordmark .wings,#shortcuts,.option small,.dest .arr,footer span+span{display:none}
+ .wordmark .wings,#shortcuts,.option small,.dest .arr,footer span+span,.footerHint{display:none}
  .mapbody,.columns{flex-direction:column}.mainmap{min-height:35vh}.dest{width:100%;overflow:auto}.dest h2{margin-bottom:8px}
  nav{gap:4px}nav button{width:33px;height:33px}#skybtn{gap:4px;padding:0 8px;font-size:13px}
  .marker{width:20px;height:20px;font-size:10px}.wordmark strong{font-size:16px}}
@@ -152,13 +152,13 @@ input[type=checkbox]{width:17px;height:17px;cursor:pointer}
  #shortcuts{gap:7px;padding:7px 5px}
  #shortcuts span:first-child{display:none}
 }
-@media(min-width:1391px) and (max-width:1640px){
- #shortcuts:not(.reduced){left:calc(50% + 50px);gap:13px}
- #place{max-width:calc(50vw - var(--edge) - var(--mini) - 340px)}
+@media(min-width:1521px) and (max-width:1740px){
+ #shortcuts:not(.reduced){left:calc(50% + 50px);gap:11px}
+ #place{max-width:calc(50vw - var(--edge) - var(--mini) - 385px)}
 }
 
 /* Touch ride. Only the controls intercept touches over the camera. */
-html:not(.touch) .touchOnly,.touch #shortcuts,.touch .keyboard,.touch .mapkey kbd,.touch footer span+span{display:none}
+html:not(.touch) .touchOnly,.touch #shortcuts,.touch .keyboard,.touch .mapkey kbd,.touch footer span+span,.touch .footerHint{display:none}
 html.touch{
  --edge:clamp(12px,3.6vmin,24px);
  --left:calc(var(--edge) + env(safe-area-inset-left,0px));
@@ -682,8 +682,8 @@ html.touch{
 #preferences .columns{margin-top:16px}
 
 @media(max-width:600px){
- .modeChooser{grid-template-columns:1fr;gap:8px;margin-top:12px}
- .modeCard{padding:10px 12px}
+ .modeChooser{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:12px}
+ .modeCard{padding:10px 12px;min-width:0}
  #preferences.welcome{padding:20px 18px 16px}
  #preferences.welcome .welcomeBrand strong{font-size:23px}
  #preferences.welcome .welcomeBrand .wings{width:34px;height:27px}
@@ -707,6 +707,84 @@ html.touch{
  .touch #preferences.welcome .welcomeLead{margin-top:6px;font-size:12px}
  .touch #preferences.welcome .welcomeActions{margin:10px 0}
  .touch .ghostBtn{height:36px;font-size:12px}
+}
+
+.footerActions{display:flex;align-items:center;gap:12px;flex:none}
+.footerHint{display:inline-flex;align-items:center}
+.supportPill{
+ display:inline-flex;align-items:center;gap:6px;text-decoration:none;pointer-events:auto;white-space:nowrap;
+ padding:5px 11px 5px 9px;border-radius:99px;font-size:12px;font-weight:650;color:#ffe6e2;
+ background:rgba(255,94,91,.16);border:1px solid rgba(255,118,110,.44);
+ transition:background .18s,border-color .18s,color .18s,transform .15s
+}
+.supportPill svg{width:15px;height:15px;flex:none;color:#fff5f3}
+.supportPill:hover{background:rgba(255,94,91,.3);border-color:#ff8f89;color:#fff}
+.supportPill:focus-visible,.supportCard:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hudSupport{padding:3px 9px 3px 7px;font-size:11.5px;line-height:1.25;border-color:rgba(255,118,110,.38)}
+#shortcuts.reduced .hudSupport{
+ background:rgba(13,24,36,.74);border-color:rgba(255,118,110,.48);
+ backdrop-filter:blur(10px);padding:4px 10px 4px 8px;text-shadow:none
+}
+#shortcuts.reduced .hudSupport:hover{background:rgba(255,94,91,.32);border-color:#ff948f}
+#preferences.welcome .menuSupport{display:none}
+.supportCard{
+ display:none;align-items:center;gap:12px;margin:0 0 14px;padding:10px 13px;border-radius:13px;
+ text-decoration:none;color:var(--milk);pointer-events:auto;flex:none;
+ background:linear-gradient(125deg,rgba(255,94,91,.16),rgba(19,36,44,.84) 68%);
+ border:1px solid rgba(255,118,110,.42);
+ transition:background .18s,border-color .18s,transform .16s,box-shadow .18s
+}
+.supportCard:hover{
+ background:linear-gradient(125deg,rgba(255,94,91,.24),rgba(23,44,54,.9) 68%);
+ border-color:#ff8f89;transform:translateY(-1px);box-shadow:0 6px 20px rgba(255,94,91,.18)
+}
+#preferences.welcome .supportCard{display:flex}
+.supportIcon{
+ width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none;
+ background:rgba(255,94,91,.2);color:#fff5f3
+}
+.supportIcon svg{width:20px;height:20px}
+.supportCopy{min-width:0;flex:1}
+.supportCopy b{display:block;font-size:13.5px;font-weight:750;line-height:1.2;color:var(--milk)}
+.supportCopy small{
+ display:block;margin-top:3px;font-size:12px;font-weight:450;letter-spacing:0;line-height:1.3;
+ color:#d7c6c8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+.supportCta{
+ flex:none;font-size:11.5px;font-weight:750;letter-spacing:.2px;padding:5px 11px;border-radius:99px;
+ background:#ff5e5b;color:#fff;white-space:nowrap
+}
+.supportCard:hover .supportCta{background:#ff706d}
+#preferences.welcome .welcomeActions{margin-bottom:12px}
+.touch footer .supportPill{padding:5px 10px 5px 8px;font-size:11.5px}
+@media(max-width:520px){
+ .footerActions{gap:8px}
+ .supportPill .wideText,.supportCopy .wideText{display:none}
+}
+@media(max-width:440px){
+ .touch #preferences footer{gap:8px}
+ .touch #preferences footer>span{min-width:0;flex:1 1 70px;font-size:9.5px;line-height:1.25}
+ .touch #preferences .footerActions{gap:6px}
+ .touch #preferences .menuSupport{padding:5px 8px;gap:4px;font-size:11px}
+ .touch #preferences #resume{padding:0 11px;font-size:12px;height:38px}
+}
+@media(max-width:600px){
+ .supportCard{padding:9px 11px;gap:10px;margin-bottom:12px}
+ .supportIcon{width:32px;height:32px;border-radius:9px}
+ .supportIcon svg{width:18px;height:18px}
+ .supportCopy b{font-size:12.5px}
+ .supportCopy small{font-size:11.5px}
+ .supportCta{padding:5px 10px;font-size:11px}
+}
+@media(orientation:landscape) and (max-height:540px){
+ .touch #preferences.welcome .welcomeActions{margin:8px 0}
+ .touch .supportCard{padding:6px 10px;gap:9px;margin-bottom:8px;border-radius:10px}
+ .touch .supportIcon{width:26px;height:26px;border-radius:7px}
+ .touch .supportIcon svg{width:15px;height:15px}
+ .touch .supportCopy b{font-size:12px}
+ .touch .supportCopy small{display:none}
+ .touch .supportCta{padding:4px 9px;font-size:10.5px}
+ .touch footer .supportPill{padding:4px 8px;font-size:11px}
 }
 </style>
 </head>
@@ -736,6 +814,7 @@ html.touch{
  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></symbol>
  <symbol id="light" viewBox="0 0 24 24"><path d="M12 6c12 0 12 12 0 12q-3-6 0-12ZM3 8l4-1m-4 5 4-1m-4 5 4-1m-4 5 4-1"/></symbol>
  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.5 4.6 13.3A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 7.4 7.3Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="kofi" viewBox="0 0 24 24"><path d="M3 6h13.5v7.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/><path d="M16.5 8h2a2.75 2.75 0 0 1 0 5.5h-2"/><path d="M9.75 15.3 7.3 12.9a1.7 1.7 0 0 1 2.45-2.35 1.7 1.7 0 0 1 2.45 2.35Z" fill="#ff5e5b" stroke="none"/></symbol>
  <symbol id="jumpIcon" viewBox="0 0 24 24"><path d="M12 19V5m0 0-5 5m5-5 5 5M6 21h12"/></symbol>
  <symbol id="scopeIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></symbol>
  <symbol id="gun-0" viewBox="0 0 64 36"><path fill="currentColor" stroke="none" d="M12 9h34v8H29l-3 14h-9l3-14h-8zm25 8h4v4h-4z"/></symbol>
@@ -840,6 +919,7 @@ html.touch{
   <button id="camBtn"><kbd>C</kbd> Camera</button>
   <button id="foodBtn"><kbd>F</kbd> Food &amp; shops</button>
   <button id="help"><kbd>?</kbd> Controls</button>
+  <a id="supportBtn" class="supportPill hudSupport" href="https://ko-fi.com/guangfufun" target="_blank" rel="noopener noreferrer" title="Support Guangfu Ride on Ko-fi"><svg><use href="#kofi"/></svg>Support</a>
  </div>
  <div id="footKeys" hidden>
   <span><kbd>WASD</kbd> Move</span><span><kbd>Space</kbd> Jump</span><span><kbd>Shift</kbd> Run</span>
@@ -886,7 +966,7 @@ html.touch{
     <div id="list"></div>
    </div>
   </div>
-  <footer><span>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · ODbL &nbsp; / &nbsp; Terrain © <a target="_blank" rel="noopener" href="https://data.gov.tw/dataset/178729">Taiwan MOI</a> · <a target="_blank" rel="noopener" href="https://data.gov.tw/license">OGL 1.0</a></span><span><kbd>M</kbd> Return to ride</span></footer>
+  <footer><span>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · ODbL &nbsp; / &nbsp; Terrain © <a target="_blank" rel="noopener" href="https://data.gov.tw/dataset/178729">Taiwan MOI</a> · <a target="_blank" rel="noopener" href="https://data.gov.tw/license">OGL 1.0</a></span><div class="footerActions"><a class="supportPill" href="https://ko-fi.com/guangfufun" target="_blank" rel="noopener noreferrer"><svg><use href="#kofi"/></svg><span>Support<span class="wideText"> on Ko-fi</span></span></a><span class="footerHint"><kbd>M</kbd> Return to ride</span></div></footer>
  </section>
  <section id="preferences" hidden>
   <header>
@@ -922,6 +1002,14 @@ html.touch{
    <button id="openMapFromMenu" class="ghostBtn"><svg><use href="#pin"/></svg>Campus map</button>
    <button id="openSettings" class="ghostBtn"><svg><use href="#settings"/></svg>Settings &amp; controls</button>
   </div>
+  <a class="supportCard" href="https://ko-fi.com/guangfufun" target="_blank" rel="noopener noreferrer">
+   <span class="supportIcon" aria-hidden="true"><svg><use href="#kofi"/></svg></span>
+   <span class="supportCopy">
+    <b>Enjoying Guangfu Ride?</b>
+    <small>Support on Ko-fi<span class="wideText"> · ko-fi.com/guangfufun</span></small>
+   </span>
+   <span class="supportCta">Support →</span>
+  </a>
   <div class="columns">
    <div class="settings">
     <h2>World</h2>
@@ -985,7 +1073,7 @@ html.touch{
     <p>Hide interface<kbd>U</kbd></p>
    </div>
   </div>
-  <footer><span>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span><button id="resume">Resume ride &nbsp; →</button></footer>
+  <footer><span>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span><div class="footerActions"><a class="supportPill menuSupport" href="https://ko-fi.com/guangfufun" target="_blank" rel="noopener noreferrer"><svg><use href="#kofi"/></svg><span>Support<span class="wideText"> on Ko-fi</span></span></a><button id="resume">Resume ride &nbsp; →</button></div></footer>
  </section>
 </div>
 <div id="loading">
