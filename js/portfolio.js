@@ -75,9 +75,6 @@ if (navigator.clipboard) {
     resetCopy = setTimeout(() => { statusMessage.textContent = ''; }, 2400);
   });
 }
-if (location.protocol === 'file:') {
-  all('a[href="nycu/"], a[href="pong/"]').forEach(link => { link.href += 'index.html'; });
-}
 
 // Contour lines behind the portrait.
 const contours = find('.contours');

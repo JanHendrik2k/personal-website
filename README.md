@@ -2,10 +2,10 @@
 
 The portfolio is a static site. Run `python3 -m http.server 4317 --bind 127.0.0.1` in this directory, then open [the local preview](http://127.0.0.1:4317/). Deployment uses the root document and existing `CNAME`. There is no build step or production dependency on an AI service.
 
-- `index.html` contains the biography, project links, work history and education. The selected work covers the Ericsson thesis, [Guangfu Ride](https://github.com/JanHendrik2k/GuangfuModel), [JanChinese](https://janchinese.com/), [ProduceIO](https://github.com/JanHendrik2k/ProduceIO) and [mobile cloud offloading](https://github.com/JanHendrik2k/EP2200_Project).
+- `index.html` contains the biography, project links, work history and education. The selected work covers the Ericsson thesis, [Guangfu Fun](https://guangfu.fun/), [JanChinese](https://github.com/JanHendrik2k/janchinese), [ProduceIO](https://github.com/JanHendrik2k/ProduceIO) and [mobile cloud offloading](https://github.com/JanHendrik2k/EP2200_Project).
 - `css/portfolio.css` and `js/portfolio.js` control layout, motion, navigation and optional synthesized ambient audio. Native scrolling and the browser’s reduced-motion setting work throughout.
 - `assets/` contains web-ready images, a portrait derived from `img/newpic.jpg`, and self-hosted DM Sans, Caveat and IBM Plex Mono with their licenses. Caveat is subset to the portrait caption. The three ProduceIO stills, caption track and sample episode are in `assets/produceio/`. Original generated illustrations and the Guangfu Ride reference screenshot are in `assets/art/`.
-- `nycu/` and `pong/` are standalone experiences on the same site.
+- `nycu/` redirects old [Guangfu Fun](https://github.com/JanHendrik2k/GuangfuModel) links to [guangfu.fun](https://guangfu.fun/). With JavaScript enabled, the redirect preserves query strings and fragments for shared rides.
 
 ## Illustration workflow
 
